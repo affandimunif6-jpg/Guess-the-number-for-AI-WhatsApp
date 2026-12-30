@@ -13,7 +13,7 @@ Bikin AI lo gak cuma bisa jawab chat, tapi bisa diajak main!
 1. Buka file `SKILL.md` di repo ini
 2. Copy isi `SKILL.md`
 3. Kirim ke AI / Nova lo, atau suruh AI lo baca link ini:
-   `https://raw.githubusercontent.com/[username-lo]/[nama-repo-lo]/main/SKILL.md`
+   `https://raw.githubusercontent.com/affandimunif6-jpg/Guess-the-number-for-AI-WhatsApp/refs/heads/main/skill.md`
 4. Bilang ke AI lo: "Main tebak angka!"
 5. Selesai! Tinggal nebak!
 
